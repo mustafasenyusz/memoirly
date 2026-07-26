@@ -1,19 +1,60 @@
-Memoirly
-Memoirly, kişisel anılarımı dijital ortamda düzenli ve güvenli bir şekilde tutmak için geliştirdiğim bir mobil uygulama projesi. Bu projeyi sadece bir uygulama olarak değil, aynı zamanda yazılım geliştirme sürecindeki teknik yolculuğumun bir parçası olarak görüyorum.
+# Memoirly
 
-Geçmişte benzer bir günlük uygulaması geliştirme girişimim olmuştu. O zamanlar state yönetimini sadece useState gibi temel yapıları kullanarak çözmeye çalışıyordum. Uygulama basitken her şey yolundaydı ancak veri sayısı arttıkça ve ekranlar arası veri taşımak gerektiğinde kodun kontrolü zorlaşmaya başlamıştı. Her parçanın birbiriyle tutarsız olduğu bir yapıda geliştirme yapmak, projenin ilerlemesini yavaşlatan bir engele dönüşmüştü.
+> A personal journaling app focused on maintainable state, thoughtful mobile UX, and offline persistence.
 
-Memoirly projesinde bu sorunu aşmak için Redux Toolkit kullanmaya karar verdim. Veri yönetimini merkezi bir noktaya taşımak, uygulamanın anı ekleme, listeleme veya silme gibi fonksiyonlarının çok daha kararlı çalışmasını sağladı. Şu anki aşamada verilerin telefonda kalıcı olması için AsyncStorage yapısını kullanıyorum. Bu sayede uygulama kapatılıp açıldığında anılar silinmiyor.
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white)
 
-Şu an bir veritabanı altyapısı kullanmıyorum ancak bu konudaki öğrenme sürecim aktif bir şekilde devam ediyor. SQL üzerine çalışıyorum ve öğrendiğim bu yeni yetkinlikleri en kısa sürede projeye dahil etmeyi planlıyorum. Bir sonraki aşamada yerel depolamadan daha profesyonel bir veritabanı yapısına geçerek, verileri daha verimli işleyebileceğim bir mimari kuracağım.
+## Overview
 
-Bu proje benim için sadece kod yazmaktan ibaret değil; karşılaştığım zorlukları nasıl daha iyi bir mimariyle aşabileceğimi gözlemlediğim bir süreç. SQL entegrasyonu ve geliştirmelerle birlikte projenin evrimini görmeye devam edeceğim.
+Memoirly is a frontend-focused mobile journal and a record of my growth from component-level state toward a more structured application architecture. It uses Redux Toolkit for predictable data flow and AsyncStorage-backed persistence for an offline-first experience.
 
-Project Overview
-Memoirly is a personal diary app I am building to document my daily experiences. This project serves as a key milestone in my development journey, moving away from simple state management to a more structured and professional architecture.
+## Features
 
-In my previous attempts, I relied entirely on basic hooks for managing data. As the application expanded, that approach became unmanageable and hindered my progress. By incorporating Redux Toolkit into Memoirly, I have centralized the data flow, which has significantly improved the app's stability and maintainability.
+- Create and browse personal journal entries
+- Open dedicated detail views for saved memories
+- Keep entries available after the app restarts
+- Use a centralized Redux flow for entry and user state
+- Navigate through authentication, journal, support, and information screens
+- Present content through a focused, mobile-first interface
 
-Currently, I am using AsyncStorage to ensure data persistence, allowing users to save their memories locally on their devices. While the app currently operates without a formal database, I am actively learning SQL. My next goal is to implement a robust database infrastructure to replace the local storage, which will allow for more scalable data handling.
+## What this project demonstrates
 
-This project is a work in progress and a reflection of my growth as a developer. I am documenting the lessons I learn along the way and look forward to transitioning this app to a full-stack database environment.
+- Moving from scattered local state to domain-based Redux slices
+- Modeling data and screen contracts with TypeScript
+- Separating routes, state logic, and presentation concerns
+- Designing persistent client-side experiences
+
+## Tech stack
+
+| Area | Technology |
+| --- | --- |
+| Mobile UI | React Native, Expo |
+| Language | TypeScript |
+| Navigation | Expo Router |
+| State | Redux Toolkit, React Redux |
+| Persistence | Redux Persist, AsyncStorage |
+
+## Run locally
+
+```bash
+git clone https://github.com/mustafasenyusz/Memoirly.git
+cd Memoirly
+npm install
+npx expo start
+```
+
+## Roadmap
+
+- Connect entries to a Node.js and Express API
+- Move persistence from local storage to PostgreSQL
+- Add search, filters, and editing
+- Add tests and stronger input validation
+
+Memoirly is intentionally evolving with my database learning: the current version highlights my frontend strengths, while the roadmap documents the next full-stack step.
+
+## Developer
+
+Built by [Mustafa Şenyüz](https://github.com/mustafasenyusz).
